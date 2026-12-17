@@ -5,6 +5,6 @@ namespace GymManagementSystem.Reposities.Contract
 {
     public interface IMemberShipRepository
     {
-        Task<bool> AnyAsync(Expression<Func<MemberShip, bool>> predicate ,CancellationToken ct =default );
+        Task<bool> AnyAsync(Expression<Func<MemberShip, bool>> predicate ,CancellationToken ct =default ); 
     }
 }
